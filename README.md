@@ -71,8 +71,7 @@ Buttons are wired active-low using `INPUT_PULLUP` (button connects GPIO pin to `
 - ✅ Multiple Buttons (4 working arcade buttons & LEDs)
 - ✅ Data Logging (Persistent Top 5 NVS leaderboard & total games played)
 - ✅ OLED Display (Setup menu, rounds/progress counter, live reaction time & leaderboard)
-- ⬜ Bluetooth
-- ⬜ Mobile App
+
 
 ---
 
@@ -80,6 +79,5 @@ Buttons are wired active-low using `INPUT_PULLUP` (button connects GPIO pin to `
 
 - Batak-style reaction wall
 - Sports-specific training
-- Random patterns
-- Memory mode
-- AI difficulty adjustment
+- Customized PCB
+- 3D Printed Enclosure 
